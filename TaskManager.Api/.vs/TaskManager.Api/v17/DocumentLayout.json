@@ -1,41 +1,41 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\",
+  "WorkspaceRootPath": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\repository\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\repository\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:repository\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\utils\\corssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\utils\\corssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:utils\\corssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\pytiendashaddai\\taskmanager.api\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|c:\\users\\intel\\desktop\\plantilla_web\\taskmanager.api\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{777E39D1-7618-4EC6-BBBA-0D01F8866629}|TaskManager.Api.csproj|solutionrelative:data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -56,61 +56,57 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "CorsSettings.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Utils\\CorsSettings.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Utils\\CorsSettings.cs",
               "RelativeDocumentMoniker": "Utils\\CorsSettings.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Utils\\CorsSettings.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Utils\\CorsSettings.cs",
               "RelativeToolTip": "Utils\\CorsSettings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T18:44:13.295Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-23T18:44:13.295Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T18:30:39.172Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-23T18:30:39.172Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Controllers\\UserController.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Controllers\\UserController.cs",
               "RelativeToolTip": "Controllers\\UserController.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T18:38:54.131Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-16T18:38:54.131Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "IUserService.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Repository\\IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Repository\\IUserService.cs",
               "RelativeDocumentMoniker": "Repository\\IUserService.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Repository\\IUserService.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Repository\\IUserService.cs",
               "RelativeToolTip": "Repository\\IUserService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T18:35:28.129Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-16T18:35:28.129Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Services\\UserService.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Services\\UserService.cs",
               "RelativeDocumentMoniker": "Services\\UserService.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Services\\UserService.cs",
               "RelativeToolTip": "Services\\UserService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -121,9 +117,9 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "TasksController.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Controllers\\TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Controllers\\TasksController.cs",
               "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Controllers\\TasksController.cs",
               "RelativeToolTip": "Controllers\\TasksController.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -133,22 +129,21 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "TaskItem.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Models\\TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Models\\TaskItem.cs",
               "RelativeDocumentMoniker": "Models\\TaskItem.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Models\\TaskItem.cs",
               "RelativeToolTip": "Models\\TaskItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T17:45:52.847Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-16T17:45:52.847Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Models\\User.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Models\\User.cs",
               "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Models\\User.cs",
               "RelativeToolTip": "Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -158,9 +153,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "DbContext.cs",
-              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Data\\DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Data\\DbContext.cs",
               "RelativeDocumentMoniker": "Data\\DbContext.cs",
-              "ToolTip": "C:\\Users\\INTEL\\Desktop\\pyTiendaShaddai\\TaskManager.Api\\Data\\DbContext.cs",
+              "ToolTip": "C:\\Users\\INTEL\\Desktop\\plantilla_web\\TaskManager.Api\\Data\\DbContext.cs",
               "RelativeToolTip": "Data\\DbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
